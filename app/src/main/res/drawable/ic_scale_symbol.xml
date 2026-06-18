@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="66dp"
+    android:height="66dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Base Weighbridge Platform Beam -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M2,19 h20 v2 H2 z" />
+    
+    <!-- Heavy Load-Cell Ground Supports -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M5,21 h2 v1 H5 z" />
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M17,21 h2 v1 H17 z" />
+
+    <!-- Digital Dial / Scale Head Bracket -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M8,4 h8 v10 H8 z" />
+        
+    <!-- Scale Dial Screen Inner Cutout -->
+    <path
+        android:fillColor="#111827"
+        android:pathData="M9,5 h6 v6 H9 z" />
+        
+    <!-- Stand Neck Column -->
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M11,14 h2 v5 H11 z" />
+        
+    <!-- Arrow Weights Indicating Sync Stream (Balance Arrow) -->
+    <path
+        android:fillColor="#FF9900"
+        android:pathData="M12,6 L10,8 H11 V10 H13 V8 H14 Z" />
+</vector>

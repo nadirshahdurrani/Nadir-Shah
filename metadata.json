@@ -1,0 +1,6 @@
+{
+  "name": "Weighbridge Sync",
+  "description": "Hardware bridge and sync dashboard controller for electronic weight indicators. Integrates simulated parameters, local TCP client connections, and live socket logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
